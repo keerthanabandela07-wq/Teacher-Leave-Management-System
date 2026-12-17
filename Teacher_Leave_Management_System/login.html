@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login - Faculty Portal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="form-container">
+
+        <div class="form-heading">
+
+            <i class="fas fa-user-circle"></i>
+
+            <h2>Faculty Portal Login</h2>
+
+            <p>Login to access your account</p>
+
+        </div>
+
+        <form id="loginForm">
+
+            <div class="form-group">
+
+                <label for="username">Username</label>
+
+                <input type="text" id="username"
+                placeholder="Enter your username" required>
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="password">Password</label>
+
+                <input type="password" id="password"
+                placeholder="Enter your password" required>
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="role">Select Role</label>
+
+                <select id="role" required>
+
+                    <option value="">Choose your role</option>
+
+                    <option value="teacher">Teacher</option>
+
+                    <option value="admin">Administrator</option>
+
+                </select>
+
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Login
+            </button>
+
+            <p id="loginMessage"></p>
+            <p>
+    New teacher?
+    <a href="register.html">Create an account</a>
+</p>
+
+        </form>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

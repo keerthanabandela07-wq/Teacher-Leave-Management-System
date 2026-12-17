@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Administrator Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>
+            <i class="fas fa-graduation-cap"></i>
+            Faculty Portal
+        </h2>
+
+        <p class="menu-title">ADMIN MENU</p>
+
+        <a href="admin.html" class="active">
+            <i class="fas fa-home"></i> Dashboard
+        </a>
+
+        <a href="#applications">
+            <i class="fas fa-file-alt"></i> Leave Applications
+        </a>
+
+        <a href="#" class="logout-btn">
+    <i class="fas fa-sign-out-alt"></i>
+    Logout
+</a>
+
+        <div class="sidebar-footer">
+            Administrator Portal<br>
+            Academic Year 2026-27
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <!-- Header -->
+
+        <header class="dashboard-header">
+
+            <div>
+                <h1>Administrator Dashboard</h1>
+                <p>Manage teacher leave applications.</p>
+            </div>
+
+            <div class="profile">
+                <i class="fas fa-user-circle"></i>
+                <span>Administrator</span>
+            </div>
+
+        </header>
+
+
+        <!-- Welcome Section -->
+
+        <section class="welcome-box">
+
+            <h2>Welcome, Administrator!</h2>
+
+            <p>
+                View, review and manage all teacher leave requests.
+            </p>
+
+        </section>
+
+
+        <!-- Summary Cards -->
+
+        <section class="summary-cards">
+
+            <div class="summary-card">
+
+                <div class="card-icon">
+                    <i class="fas fa-file-alt"></i>
+                </div>
+
+                <h3>Total Applications</h3>
+
+                <h2 id="adminTotal">0</h2>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <div class="card-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+
+                <h3>Pending</h3>
+
+                <h2 id="adminPending">0</h2>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <div class="card-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+
+                <h3>Approved</h3>
+
+                <h2 id="adminApproved">0</h2>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <div class="card-icon">
+                    <i class="fas fa-times-circle"></i>
+                </div>
+
+                <h3>Rejected</h3>
+
+                <h2 id="adminRejected">0</h2>
+
+            </div>
+
+        </section>
+
+
+        <!-- Applications Table -->
+
+        <section class="requests-section" id="applications">
+
+            <h2>Teacher Leave Applications</h2>
+            <button id="exportApplications" class="submit-btn">
+    <i class="fas fa-file-export"></i> Export All Applications
+</button><!-- SEARCH AND FILTER -->
+
+<div class="filter-container">
+
+    <input type="text"
+    id="searchTeacher"
+    placeholder="Search teacher name...">
+
+    <select id="filterDepartment">
+        <option value="">All Departments</option>
+        <option value="CSE">CSE</option>
+        <option value="CSM">CSM</option>
+        <option value="ECE">ECE</option>
+        <option value="EEE">EEE</option>
+        <option value="MECH">MECH</option>
+        <option value="CIVIL">CIVIL</option>
+    </select>
+
+    <select id="filterStatus">
+        <option value="">All Status</option>
+        <option value="Pending">Pending</option>
+        <option value="Approved">Approved</option>
+        <option value="Rejected">Rejected</option>
+    </select>
+
+</div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+    <tr>
+        <th>Application ID</th>
+        <th>Submitted Date</th>
+        <th>Teacher Name</th>
+        <th>Department</th>
+        <th>Leave Type</th>
+        <th>From Date</th>
+        <th>To Date</th>
+        <th>Reason</th>
+        <th>Status</th>
+        <th>Action</th>
+    </tr>
+</thead>
+
+                    <tbody id="adminRequests">
+
+                        <tr>
+                            <td colspan="10">
+                                No applications available.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

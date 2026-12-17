@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Apply for Leave</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+
+        <h2><i class="fas fa-graduation-cap"></i> Faculty Portal</h2>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <a href="teacher.html">
+            <i class="fas fa-home"></i> Dashboard
+        </a>
+
+        <a href="apply-leave.html" class="active">
+            <i class="fas fa-calendar-plus"></i> Apply for Leave
+        </a>
+
+        <a href="teacher.html#requests">
+            <i class="fas fa-file-alt"></i> My Requests
+        </a>
+
+        <a href="index.html">
+            <i class="fas fa-sign-out-alt"></i> Logout
+        </a>
+
+        <div class="sidebar-footer">
+            Teacher Portal<br>
+            Academic Year 2026-27
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="dashboard-header">
+
+            <div>
+                <h1>Leave Application</h1>
+                <p>Fill in the details to submit your leave request.</p>
+            </div>
+
+            <div class="profile">
+                <i class="fas fa-user-circle"></i>
+                <span>Teacher</span>
+            </div>
+
+        </header>
+
+        <section class="form-container">
+
+            <div class="form-heading">
+
+                <div class="form-icon">
+                    <i class="fas fa-file-signature"></i>
+                </div>
+
+                <div>
+                    <h2>Leave Request Form</h2>
+                    <p>Please provide the required information.</p>
+                </div>
+
+            </div>
+
+            <form id="leaveForm">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="teacherName">Teacher Name *</label>
+                        <input type="text"
+                        id="teacherName"
+                        placeholder="Enter your full name"
+                        required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="department">Department *</label>
+                        <select id="department" required>
+                            <option value="">Select Department</option>
+                            <option value="CSE">CSE</option>
+                            <option value="CSM">CSM</option>
+                            <option value="ECE">ECE</option>
+                            <option value="EEE">EEE</option>
+                            <option value="MECH">MECH</option>
+                            <option value="CIVIL">CIVIL</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="leaveType">Leave Type *</label>
+                        <select id="leaveType" required>
+                            <option value="">Select Leave Type</option>
+                            <option value="Medical Leave">Medical Leave</option>
+                            <option value="Casual Leave">Casual Leave</option>
+                            <option value="Academic Leave">Academic Leave</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fromDate">From Date *</label>
+                        <input type="date" id="fromDate" required>
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="toDate">To Date *</label>
+                        <input type="date" id="toDate" required>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="reason">Reason for Leave *</label>
+                    <textarea id="reason"
+                    rows="4"
+                    placeholder="Enter the reason for your leave"
+                    required></textarea>
+                </div>
+
+                <p id="formMessage"></p>
+
+                <div class="form-buttons">
+                    <button type="reset" class="reset-btn">
+                        Clear Form
+                    </button>
+
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i>
+                        Submit Application
+                    </button>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

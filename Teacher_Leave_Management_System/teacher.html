@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Teacher Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+
+        <h2><i class="fas fa-graduation-cap"></i> Faculty Portal</h2>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <a href="teacher.html" class="active">
+            <i class="fas fa-home"></i> Dashboard
+        </a>
+
+        <a href="apply-leave.html">
+            <i class="fas fa-calendar-plus"></i> Apply for Leave
+        </a>
+
+        <a href="#requests">
+            <i class="fas fa-file-alt"></i> My Requests
+        </a>
+       <a href="#" class="logout-btn">
+    <i class="fas fa-sign-out-alt"></i>
+    Logout
+</a> 
+
+
+        <div class="sidebar-footer">
+            Teacher Portal<br>
+            Academic Year 2026-27
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="dashboard-header">
+
+            <div>
+                <h1>Teacher Dashboard</h1>
+                <p>Welcome to your leave management portal.</p>
+            </div>
+
+            <div class="profile">
+                <i class="fas fa-user-circle"></i>
+                <span>Teacher</span>
+            </div>
+
+        </header>
+
+        <section class="welcome-box">
+            <div class="teacher-profile">
+    <p><strong>Teacher Name:</strong> <span id="teacherNameDisplay"></span></p>
+    <p><strong>Username:</strong> <span id="teacherUsernameDisplay"></span></p>
+    <p><strong>Department:</strong> <span id="teacherDepartmentDisplay"></span></p>
+</div>
+
+            <h2>Hello, Teacher!</h2>
+
+            <p>
+                Manage your leave applications easily through the Faculty Portal.
+            </p>
+
+            <a href="apply-leave.html" class="apply-btn">
+                <i class="fas fa-plus"></i> Apply for Leave
+            </a>
+
+        </section>
+
+        <section class="summary-cards">
+
+            <div class="summary-card">
+                <div class="card-icon">
+                    <i class="fas fa-file-alt"></i>
+                </div>
+                <h3>Total Requests</h3>
+                <h2 id="totalRequests">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <div class="card-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <h3>Pending Requests</h3>
+                <h2 id="pendingRequests">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <div class="card-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3>Approved Requests</h3>
+                <h2 id="approvedRequests">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <div class="card-icon">
+                    <i class="fas fa-times-circle"></i>
+                </div>
+                <h3>Rejected Requests</h3>
+                <h2 id="rejectedRequests">0</h2>
+            </div>
+
+        </section>
+
+        <section class="requests-section" id="requests">
+
+            <h2>My Leave Requests</h2>
+            <button id="downloadHistory" class="submit-btn">
+    <i class="fas fa-download"></i> Download Leave History
+</button>
+
+            <div class="table-container">
+
+                <table>
+
+                   <thead>
+    <tr>
+        <th>Application ID</th>
+        <th>Submitted Date</th>
+        <th>Leave Type</th>
+        <th>From Date</th>
+        <th>To Date</th>
+        <th>Reason</th>
+        <th>Status</th>
+    </tr>
+</thead>
+
+                    <tbody id="teacherRequests">
+
+                        <tr>
+                            <td colspan="7">
+                                No leave applications submitted yet.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

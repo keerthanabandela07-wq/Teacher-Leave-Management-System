@@ -59,7 +59,7 @@ This project was collaboratively developed by the following team members:
 | 3 | 2025DCSBT10095 | BANDARU RAJESH |
 | 4 | 2025DCSBT10096 | BANDARU SYAMALA |
 | 5 | 2025DCSBT10097 | BANDELA KEERTHANA |
-<img width="2364" height="285" alt="image" src="https://github.com/user-attachments/assets/caad13f1-294c-4627-ada1-6a03d44440f2" />
+
 
 ## Repository Contents
 This repository contains the complete source code, project report, and presentation.
